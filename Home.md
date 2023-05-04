@@ -4,7 +4,7 @@ Welcome to the Hammurabi Project wiki. Some useful starting points:
 - [[Design principles]]
 - Architectural vision
 - Documentation
-- [Data privacy subproject]
+- [[Data privacy subproject]]
 - Using the knowledge base
 - [[Project history]]
 
